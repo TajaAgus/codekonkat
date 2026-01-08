@@ -1,0 +1,14 @@
+[project]
+name = "codekonkat"
+version = "1.0.0"
+description = "Generate folder trees and concatenate code files into a single output"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = ["pathspec>=0.12.1"]
+
+[project.scripts]
+codekonkat = "main:main"
+
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
